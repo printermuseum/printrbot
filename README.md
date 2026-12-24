@@ -108,4 +108,4 @@ please open an issue.
 | [z-nut-for-simple-1403](designs/z-nut-for-simple-1403) | [page](https://www.youmagine.com/designs/z-nut-for-simple-1403) | CC BY-SA 4.0 |
 
 The zips carry the older CC BY-SA 3.0 text (`LICENSE.html` in each folder). Credit Printrbot. This archive isn't run by
-or affiliated with Printrbot. Something here that shouldn't be? Open an issue and it will be taken down.
+or affiliated with Printrbot. Something here that shouldn't be? Open an issue and we will review it.
